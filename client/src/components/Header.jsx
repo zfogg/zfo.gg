@@ -8,7 +8,7 @@ const Header = ({ subtitle }) => {
       </Link>
       <nav aria-label="Main navigation">
         <Link
-          to="/call"
+          to="/call-me"
           className="text-sm"
           onClick={() =>
             window.dataLayer?.push({ event: "video_call_link_click", placement: "nav" })

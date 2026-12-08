@@ -56,7 +56,7 @@ const Home = () => {
               </ThingCard>
             </div>
             <Link
-              to="/call"
+              to="/call-me"
               className="inline-block -rotate-6 mt-5 underline decoration-2 underline-offset-4"
               onClick={() =>
                 window.dataLayer?.push({ event: "video_call_link_click", placement: "home" })

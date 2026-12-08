@@ -5,9 +5,9 @@ file_server
 
 # Serve named SPA routes as index.html
 @spa_routes {
-	path / /call /bitcoin /thing/gravity /email /email/confirm /404
+	path / /call-me /bitcoin /thing/gravity /email /email/confirm /404
 }
-@call path /call
+@call path /call-me
 header @call {
 	Cross-Origin-Opener-Policy same-origin
 	Cross-Origin-Embedder-Policy require-corp

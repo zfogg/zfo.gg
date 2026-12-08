@@ -35,7 +35,7 @@ function App() {
         <Layout>
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path="/call" element={<Call />} />
+            <Route path="/call-me" element={<Call />} />
             <Route path="/bitcoin" element={<Bitcoin />} />
             <Route path="/thing/gravity" element={<Gravity />} />
             <Route path="/thing/colorshifter" element={<Colorshifter />} />

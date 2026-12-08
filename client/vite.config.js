@@ -70,6 +70,7 @@ export default defineConfig({
     sitemap({
       hostname: "https://zfo.gg",
       dynamicRoutes: [
+        "/call-me",
         "/bitcoin",
         "/thing/gravity",
         "/thing/colorshifter",
