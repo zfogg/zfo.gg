@@ -5,7 +5,13 @@ file_server
 
 # Serve named SPA routes as index.html
 @spa_routes {
-	path / /bitcoin /thing/gravity /email /email/confirm /404
+	path / /call /bitcoin /thing/gravity /email /email/confirm /404
+}
+@call path /call
+header @call {
+	Cross-Origin-Opener-Policy same-origin
+	Cross-Origin-Embedder-Policy require-corp
+	Permissions-Policy "cross-origin-isolated=(self \"https://web.ascii-chat.com\")"
 }
 rewrite @spa_routes /index.html
 
