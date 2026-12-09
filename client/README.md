@@ -29,18 +29,20 @@ This is the modernized version of zfo.gg, built with the latest web technologies
 
 ## Development
 
+Run these from the repository root after enabling Corepack.
+
 ```bash
 # Install dependencies
-bun install
+pnpm install --frozen-lockfile
 
 # Start dev server
-bun run dev
+pnpm dev
 
 # Build for production
-bun run build
+pnpm build
 
 # Preview production build
-bun run preview
+pnpm preview
 ```
 
 ## Pages
