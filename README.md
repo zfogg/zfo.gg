@@ -2,6 +2,23 @@
 
 Zachary's personal website.
 
+## Local builds
+
+From the repository root, enable the Corepack pnpm shim and use the pnpm version
+pinned in `package.json`. If your Node installation omits Corepack, install it
+with `npm install --global corepack` first.
+
+```sh
+corepack enable pnpm
+pnpm install --frozen-lockfile
+pnpm build
+```
+
+Wireit caches the client checks and Vite bundle locally. The build publishes to
+`client/dist` and skips identical files. Editing existing passthrough assets in
+`client/public` copies only the changed assets. Changes to React, TypeScript, or
+CSS that Vite bundles still run the shared build and can affect several outputs.
+
 ## Built With
 
 - Bun

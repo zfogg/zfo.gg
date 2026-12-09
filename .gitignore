@@ -12,6 +12,7 @@
 /.sass-cache/
 
 /.build/
+.wireit/
 
 /dist/
 /bundle/
