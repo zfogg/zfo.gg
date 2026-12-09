@@ -3,6 +3,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { useFlowType } from "./hooks/useFlowType";
 import Layout from "./components/Layout";
 import Home from "./pages/Home";
+import Call from "./pages/Call";
 import Bitcoin from "./pages/Bitcoin";
 import Gravity from "./pages/Gravity";
 import Colorshifter from "./pages/Colorshifter";
@@ -34,6 +35,7 @@ function App() {
         <Layout>
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/call-me" element={<Call />} />
             <Route path="/bitcoin" element={<Bitcoin />} />
             <Route path="/thing/gravity" element={<Gravity />} />
             <Route path="/thing/colorshifter" element={<Colorshifter />} />

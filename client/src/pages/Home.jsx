@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { Link } from "react-router-dom";
 import ThingCard from "../components/ThingCard";
 import { useGridZips, getDefaultGridZipsConfig } from "../hooks/useGridZips";
 
@@ -54,6 +55,15 @@ const Home = () => {
                 spaniel
               </ThingCard>
             </div>
+            <Link
+              to="/call-me"
+              className="inline-block -rotate-6 mt-5 underline decoration-2 underline-offset-4"
+              onClick={() =>
+                window.dataLayer?.push({ event: "video_call_link_click", placement: "home" })
+              }
+            >
+              Video call me right now!
+            </Link>
           </div>
         </section>
       </div>

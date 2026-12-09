@@ -6,6 +6,17 @@ const Header = ({ subtitle }) => {
       <Link to="/">
         <h1>zfogg</h1>
       </Link>
+      <nav aria-label="Main navigation">
+        <Link
+          to="/call-me"
+          className="text-sm"
+          onClick={() =>
+            window.dataLayer?.push({ event: "video_call_link_click", placement: "nav" })
+          }
+        >
+          Video call
+        </Link>
+      </nav>
       {subtitle && <p className="text-2xl">{subtitle}</p>}
     </header>
   );

@@ -1,5 +1,6 @@
 @import "tailwindcss";
-@import url("/fonts.css");
+
+@source "../index.html";
 
 @theme {
   --font-aleo: "Aleo", serif;
